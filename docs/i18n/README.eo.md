@@ -11,7 +11,7 @@ Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la
 
 ## Kontraŭ ĉiuj diskriminacioj
 
-Ni batalas kontraŭ ĉiuj diskriminacioj kaj subpremoj: rasismo, ksenofobio, antisemitismo, islamofobio, kontraŭromaismo, seksismo, transfobio, samseksemfobio, lesbofobio, bifobio, interseksfobio, kapablismo, klasismo, aĝismo, dikulfobio, serofobio kaj ĉiuj aliaj.
+Ni batalas kontraŭ ĉiuj diskriminacioj kaj subpremoj: rasismo, ksenofobio, seksismo, transfobio, samseksemfobio, lesbofobio, bifobio, interseksfobio, kapablismo, klasismo, aĝismo, dikulfobio, serofobio kaj ĉiuj aliaj.
 
 ## La insigno
 
