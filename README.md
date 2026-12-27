@@ -1,14 +1,14 @@
-# Permesilo Detruo de la Kapitalismo 1.0
+# Capitalism Destruction License 1.0
 
 <p align="center"><img src="logo.svg" alt="" width="96"></p>
 
-Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la hierarkioj.
+Software for those who free themselves. Closed to capital, the State and hierarchies.
 
-[Esperanto](README.md) · [Français](docs/i18n/README.fr.md) · [English](docs/i18n/README.en.md) · [Español](docs/i18n/README.es.md)
+[English](README.md) · [Français](docs/i18n/README.fr.md) · [Español](docs/i18n/README.es.md) · [Esperanto](docs/i18n/README.eo.md)
 
-- [Legi la permesilon](docs/licence.eo.md)
+- [Read the license](LICENSE)
 - [Web](https://destruction-capitalist.github.io/licence/)
 
-## Kiel uzi ĝin
+## How to use it
 
-Kopiu la tekston en dosieron LICENSE de via projekto kaj en la linio « Copyright » metu vian jaron kaj vian nomon aŭ tiun de via kolektivo. La angla teksto estas la referenco. Ni rekonas nek la ŝtaton, nek la instituciojn, ilojn de la kapitalismo kaj de la subpremo servantajn la kapitalistan klason. Ni konsideras ĉi tiun permesilon libera: por la libereco de ĉiuj laboristoj kaj de la tuta proletaro.
+Copy the text into a LICENSE file in your project and, in the "Copyright" line, put your year and your name or your collective's. The English text is the reference. We recognise neither the State nor its institutions, instruments of capitalism and of oppression serving the capitalist class. We consider this license free: for the freedom of all workers and of the whole proletariat.

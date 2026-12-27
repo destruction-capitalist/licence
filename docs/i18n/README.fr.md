@@ -4,7 +4,7 @@
 
 Des logiciels pour celles et ceux qui s'émancipent. Fermés au capital, à l'État et aux hiérarchies.
 
-[Esperanto](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [English](../../docs/i18n/README.en.md) · [Español](../../docs/i18n/README.es.md)
+[English](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [Español](../../docs/i18n/README.es.md) · [Esperanto](../../docs/i18n/README.eo.md)
 
 - [Lire la licence](../../docs/licence.fr.md)
 - [Web](https://destruction-capitalist.github.io/licence/)

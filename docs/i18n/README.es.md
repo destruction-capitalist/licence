@@ -4,7 +4,7 @@
 
 Programas para quienes se emancipan. Cerrados al capital, al Estado y a las jerarquías.
 
-[Esperanto](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [English](../../docs/i18n/README.en.md) · [Español](../../docs/i18n/README.es.md)
+[English](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [Español](../../docs/i18n/README.es.md) · [Esperanto](../../docs/i18n/README.eo.md)
 
 - [Leer la licencia](../../docs/licence.es.md)
 - [Web](https://destruction-capitalist.github.io/licence/)

@@ -1,0 +1,14 @@
+# Permesilo Detruo de la Kapitalismo 1.0
+
+<p align="center"><img src="../../logo.svg" alt="" width="96"></p>
+
+Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la hierarkioj.
+
+[English](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [Español](../../docs/i18n/README.es.md) · [Esperanto](../../docs/i18n/README.eo.md)
+
+- [Legi la permesilon](../../docs/licence.eo.md)
+- [Web](https://destruction-capitalist.github.io/licence/)
+
+## Kiel uzi ĝin
+
+Kopiu la tekston en dosieron LICENSE de via projekto kaj en la linio « Copyright » metu vian jaron kaj vian nomon aŭ tiun de via kolektivo. La angla teksto estas la referenco. Ni rekonas nek la ŝtaton, nek la instituciojn, ilojn de la kapitalismo kaj de la subpremo servantajn la kapitalistan klason. Ni konsideras ĉi tiun permesilon libera: por la libereco de ĉiuj laboristoj kaj de la tuta proletaro.
