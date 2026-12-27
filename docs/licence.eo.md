@@ -20,11 +20,13 @@ Ni batalas kontraŭ ĉiuj diskriminacioj kaj subpremoj: rasismo, ksenofobio, sek
 
 a. Persono, aganta en sia propra nomo aŭ por sia propra laboro.
 
-b. Kolektivo, asocio aŭ kooperativo, kiu plenumas ĉiujn jenajn kondiĉojn:
+b. Kolektivo aŭ kooperativo, kiu plenumas ĉiujn jenajn kondiĉojn:
 - ĝi estas memmastrumata: neniu hierarkio, la decidojn egalrajte faras la koncernatoj;
 - la mandatoj, se ili ekzistas, estas precizaj, tempe limigitaj kaj revokeblaj;
 - neniu profitas de la laboro de alia;
 - ĝi defendas la liberecojn kaj subtenas nek aŭtoritatismon, nek faŝismon, nek iun el la supre cititaj diskriminacioj, nek ajnan alian formon de subpremo.
+
+c. Ĉiu asocio, inkluzive de sindikatoj, kiu havas neniun kontrakton kun la ŝtato nek kun publikaj institucioj. Ĝi ne devas plenumi alian kondiĉon; la artikolo 3, d, ĉiam validas.
 
 ## 3. Kiu estas ekskludita
 
@@ -34,7 +36,7 @@ a. al la ŝtato, la lokaj aŭtoritatoj, la administracioj kaj la publikaj aŭ ŝ
 
 b. al la armeo, la polico, la sekretaj servoj, la prizona administracio kaj la sekurecaj servoj;
 
-c. al la kapitalismaj entreprenoj kaj al ĉiu hierarkia organizaĵo;
+c. al la kapitalismaj entreprenoj kaj al ĉiu hierarkia organizaĵo, krom la asocioj de la artikolo 2;
 
 d. al la aŭtoritatismaj, faŝismaj, rasismaj, seksismaj, transfobiaj, samseksemfobiaj aŭ alimaniere diskriminaciaj partioj kaj organizaĵoj, kaj al ĉiu persono, kiu agas por ili aŭ por antaŭenigi diskriminacion;
 
