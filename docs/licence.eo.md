@@ -6,7 +6,7 @@ La kapitalo, la ŝtato kaj la hierarkioj ekspluatas kaj regas. Ĉi tiu programar
 
 ## Kontraŭ la aŭtorrajto
 
-Ni estas kontraŭ la aŭtorrajto kaj la intelekta proprieto. Ĝi estas absurdaĵo, kiu ne devus ekzisti: la ideoj, la scioj kaj la programoj apartenas al ĉiuj. Sed ni vivas en kapitalisma socio, kiu ĝin trudas. Ni firme batalas kontraŭ ĝi, kaj ni tenas ĉi tiun permesilon por turni tiun armilon kontraŭ tiujn, kiuj alproprigas al si la laboron de aliaj. Ni estas kontraŭ la privata proprieto de la produktiloj, materiaj kaj intelektaj. Neniu kopirajta mencio estas postulata, kaj ni forte malkonsilas ĝin. La tagon, kiam la aŭtorrajto malaperos, ĉi tiu permesilo ne plu havos kialon.
+Ni estas kontraŭ la aŭtorrajto kaj la intelekta proprieto. Ĝi estas absurdaĵo, kiu ne devus ekzisti: la ideoj, la scioj kaj la programoj apartenas al ĉiuj. Sed ni vivas en kapitalisma socio, kiu ĝin trudas. Ni firme batalas kontraŭ ĝi, kaj ni tenas ĉi tiun permesilon por turni tiun armilon kontraŭ tiujn, kiuj alproprigas al si la laboron de aliaj. Ni estas kontraŭ la privata proprieto de la produktiloj, materiaj kaj intelektaj. Ni volas neniun kopirajtan mencion, ĉar ni estas kontraŭ. La tagon, kiam la aŭtorrajto malaperos, ĉi tiu permesilo ne plu havos kialon.
 
 ## Kontraŭ ĉiuj diskriminacioj
 
@@ -46,7 +46,7 @@ e. al ĉiu, kiu agas nome, kontrakte aŭ profite de unu el la supraj, por tiu ag
 
 ## 5. Devoj
 
-Ĉi tiu permesilo akompanas ĉiun kopion aŭ modifitan version. Neniu kopirajta mencio estas deviga, kaj ni forte malkonsilas ĝin.
+Ĉi tiu permesilo akompanas ĉiun kopion aŭ modifitan version. Ni volas neniun kopirajtan mencion, ĉar ni estas kontraŭ.
 
 ## 6. La kodo restas malfermita
 

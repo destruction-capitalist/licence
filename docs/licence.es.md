@@ -6,7 +6,7 @@ El capital, el Estado y las jerarquías explotan y dominan. Este programa está 
 
 ## Contra el derecho de autor
 
-Estamos contra el derecho de autor y la propiedad intelectual. Es una aberración que no debería existir: las ideas, los saberes y los programas pertenecen a todas y a todos. Pero vivimos en una sociedad capitalista que lo impone. Lo combatimos con firmeza, y mantenemos esta licencia para volver esa arma contra quienes se apropian del trabajo ajeno. Estamos contra la propiedad privada de los medios de producción, materiales e intelectuales. No se exige ninguna mención de copyright, y la desaconsejamos vivamente. El día en que desaparezca el derecho de autor, esta licencia ya no tendrá razón de ser.
+Estamos contra el derecho de autor y la propiedad intelectual. Es una aberración que no debería existir: las ideas, los saberes y los programas pertenecen a todas y a todos. Pero vivimos en una sociedad capitalista que lo impone. Lo combatimos con firmeza, y mantenemos esta licencia para volver esa arma contra quienes se apropian del trabajo ajeno. Estamos contra la propiedad privada de los medios de producción, materiales e intelectuales. No queremos ninguna mención de copyright, porque estamos en contra. El día en que desaparezca el derecho de autor, esta licencia ya no tendrá razón de ser.
 
 ## Contra todas las discriminaciones
 
@@ -46,7 +46,7 @@ Toda versión modificada que se distribuya o se ofrezca como servicio en línea 
 
 ## 5. Obligaciones
 
-La presente licencia acompaña toda copia o versión modificada. No es obligatoria ninguna mención de copyright, y la desaconsejamos vivamente.
+La presente licencia acompaña toda copia o versión modificada. No queremos ninguna mención de copyright, porque estamos en contra.
 
 ## 6. El código sigue abierto
 

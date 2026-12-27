@@ -6,7 +6,7 @@ Le capital, l'État et les hiérarchies exploitent et dominent. Ce logiciel est 
 
 ## Contre le droit d'auteur
 
-Nous sommes contre le droit d'auteur et la propriété intellectuelle. C'est une aberration qui ne devrait pas exister : les idées, les savoirs et les programmes appartiennent à toutes et à tous. Mais nous vivons dans une société capitaliste, qui l'impose. Nous le combattons fermement, et nous maintenons cette licence pour retourner cette arme contre celles et ceux qui s'approprient le travail des autres. Nous sommes contre la propriété privée des moyens de production, matériels et intellectuels. Aucune mention de copyright n’est demandée, et nous la déconseillons vivement. Le jour où le droit d'auteur disparaîtra, cette licence n'aura plus de raison d'être.
+Nous sommes contre le droit d'auteur et la propriété intellectuelle. C'est une aberration qui ne devrait pas exister : les idées, les savoirs et les programmes appartiennent à toutes et à tous. Mais nous vivons dans une société capitaliste, qui l'impose. Nous le combattons fermement, et nous maintenons cette licence pour retourner cette arme contre celles et ceux qui s'approprient le travail des autres. Nous sommes contre la propriété privée des moyens de production, matériels et intellectuels. Nous ne voulons aucune mention de copyright, parce que nous sommes contre. Le jour où le droit d'auteur disparaîtra, cette licence n'aura plus de raison d'être.
 
 ## Contre toutes les discriminations
 
@@ -46,7 +46,7 @@ Toute version modifiée, distribuée ou proposée en service en ligne, est publi
 
 ## 5. Obligations
 
-La présente licence accompagne toute copie ou version modifiée. Aucune mention de copyright n’est obligatoire, et nous la déconseillons vivement.
+La présente licence accompagne toute copie ou version modifiée. Nous ne voulons aucune mention de copyright, parce que nous sommes contre.
 
 ## 6. Le code reste ouvert
 
