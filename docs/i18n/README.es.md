@@ -17,31 +17,31 @@ Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xen
 
 Póngala en su README, su sitio y sus archivos fuente.
 
-![La insignia](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/badges/destruction-capitalist.svg)
+![La insignia](https://destruction-capitalist.github.io/licence/badges/destruction-capitalist.svg)
 
 Markdown:
 
 ```
-[![Capitalism Destruction License 1.0](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/badges/destruction-capitalist.svg)](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/)
+[![Capitalism Destruction License 1.0](https://destruction-capitalist.github.io/licence/badges/destruction-capitalist.svg)](https://destruction-capitalist.github.io/licence/)
 ```
 
 HTML:
 
 ```
-<a href="https://gitliberty.pages.unionlibertaireanarchiste.org/licence/"><img src="https://gitliberty.pages.unionlibertaireanarchiste.org/licence/badges/destruction-capitalist.svg" alt="Capitalism Destruction License 1.0"></a>
+<a href="https://destruction-capitalist.github.io/licence/"><img src="https://destruction-capitalist.github.io/licence/badges/destruction-capitalist.svg" alt="Capitalism Destruction License 1.0"></a>
 ```
 
 Source:
 
 ```
 SPDX-License-Identifier: LicenseRef-Capitalism-Destruction-1.0
-https://gitliberty.pages.unionlibertaireanarchiste.org/licence/
+https://destruction-capitalist.github.io/licence/
 ```
 
 Markdown (small):
 
 ```
-[![Capitalism Destruction License 1.0](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/badges/destruction-capitalist-small.svg)](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/)
+[![Capitalism Destruction License 1.0](https://destruction-capitalist.github.io/licence/badges/destruction-capitalist-small.svg)](https://destruction-capitalist.github.io/licence/)
 ```
 
 ## Cómo usarla
