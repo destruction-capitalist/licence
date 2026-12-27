@@ -20,11 +20,13 @@ Toute personne ou organisation autorisée par l'article 2 peut, gratuitement, ut
 
 a. Une personne, agissant en son nom propre ou pour son propre travail.
 
-b. Un collectif, une association ou une coopérative qui réunit toutes les conditions suivantes :
+b. Un collectif ou une coopérative qui réunit toutes les conditions suivantes :
 - il est autogéré : aucune hiérarchie, les décisions sont prises par les personnes concernées, à égalité ;
 - les mandats, s'il y en a, sont précis, limités dans le temps et révocables ;
 - personne ne tire de profit du travail d'une autre ;
 - il défend les libertés et ne soutient ni l'autoritarisme, ni le fascisme, ni aucune des discriminations citées plus haut, ni aucune autre forme d'oppression.
+
+c. Toute association, syndicats compris, qui n’a aucun contrat avec l’État ni avec les institutions publiques. Elle n’a pas d’autre condition à remplir ; l’article 3, d, s’applique toujours.
 
 ## 3. Qui est exclu
 
@@ -34,7 +36,7 @@ a. à l'État, aux collectivités, aux administrations et aux institutions publi
 
 b. à l'armée, à la police, aux services de renseignement, à l'administration pénitentiaire et aux services de sécurité ;
 
-c. aux entreprises capitalistes et à toute organisation hiérarchisée ;
+c. aux entreprises capitalistes et à toute organisation hiérarchisée, hors les associations de l’article 2 ;
 
 d. aux partis et organisations autoritaires, fascistes, racistes, sexistes, transphobes, homophobes ou discriminatoires à tout autre titre, et à toute personne qui agit pour leur compte ou pour promouvoir une discrimination ;
 
