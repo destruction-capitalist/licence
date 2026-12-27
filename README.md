@@ -11,4 +11,4 @@ Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la
 
 ## Kiel uzi ĝin
 
-Kopiu la tekston en dosieron LICENSE de via projekto kaj plenigu la jaron kaj la rajtigitojn. La franca teksto estas la referenco. Ĝi ne estas libera permesilo laŭ la difino de la FSF aŭ de la OSI: ni malkaŝe asumas tiun malkonsenton. Neniu tribunalo ankoraŭ juĝis pri ĝi.
+Kopiu la tekston en dosieron LICENSE de via projekto kaj plenigu la jaron kaj la rajtigitojn. La angla teksto estas la referenco. Ĝi ne estas libera permesilo laŭ la difino de la FSF aŭ de la OSI: ni malkaŝe asumas tiun malkonsenton. Neniu tribunalo ankoraŭ juĝis pri ĝi.

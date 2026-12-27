@@ -11,4 +11,4 @@ Programas para quienes se emancipan. Cerrados al capital, al Estado y a las jera
 
 ## Cómo usarla
 
-Copie el texto en un archivo LICENSE de su proyecto y rellene el año y los titulares. El texto francés es la referencia. No es una licencia libre según la FSF o la OSI: asumimos abiertamente ese desacuerdo. Ningún tribunal la ha examinado todavía.
+Copie el texto en un archivo LICENSE de su proyecto y rellene el año y los titulares. El texto inglés es la referencia. No es una licencia libre según la FSF o la OSI: asumimos abiertamente ese desacuerdo. Ningún tribunal la ha examinado todavía.
