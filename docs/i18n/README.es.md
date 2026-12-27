@@ -9,6 +9,10 @@ Programas para quienes se emancipan. Cerrados al capital, al Estado y a las jera
 - [Leer la licencia](../../docs/licence.es.md)
 - [Web](https://destruction-capitalist.github.io/licence/)
 
+## Contra todas las discriminaciones
+
+Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xenofobia, el antisemitismo, la islamofobia, el antigitanismo, el sexismo, la transfobia, la homofobia, la lesbofobia, la bifobia, la interfobia, el capacitismo, el clasismo, el edadismo, la gordofobia, la serofobia y todas las demás.
+
 ## Cómo usarla
 
 Copie el texto en un archivo LICENSE de su proyecto y, en la línea «Copyright», ponga su año y su nombre o el de su colectivo. El texto inglés es la referencia. No reconocemos ni al Estado ni a las instituciones, instrumentos del capitalismo y de la opresión al servicio de la clase capitalista. Consideramos que esta licencia es libre: por la libertad de todas las trabajadoras, de todos los trabajadores y de todo el proletariado.

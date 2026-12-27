@@ -9,6 +9,10 @@ Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la
 - [Legi la permesilon](../../docs/licence.eo.md)
 - [Web](https://destruction-capitalist.github.io/licence/)
 
+## Kontraŭ ĉiuj diskriminacioj
+
+Ni batalas kontraŭ ĉiuj diskriminacioj kaj subpremoj: rasismo, ksenofobio, antisemitismo, islamofobio, kontraŭromaismo, seksismo, transfobio, samseksemfobio, lesbofobio, bifobio, interseksfobio, kapablismo, klasismo, aĝismo, dikulfobio, serofobio kaj ĉiuj aliaj.
+
 ## Kiel uzi ĝin
 
 Kopiu la tekston en dosieron LICENSE de via projekto kaj en la linio « Copyright » metu vian jaron kaj vian nomon aŭ tiun de via kolektivo. La angla teksto estas la referenco. Ni rekonas nek la ŝtaton, nek la instituciojn, ilojn de la kapitalismo kaj de la subpremo servantajn la kapitalistan klason. Ni konsideras ĉi tiun permesilon libera: por la libereco de ĉiuj laboristoj kaj de la tuta proletaro.

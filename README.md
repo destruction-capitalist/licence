@@ -9,6 +9,10 @@ Software for those who free themselves. Closed to capital, the State and hierarc
 - [Read the license](LICENSE)
 - [Web](https://destruction-capitalist.github.io/licence/)
 
+## Against all discrimination
+
+We fight every form of discrimination and oppression: racism, xenophobia, antisemitism, Islamophobia, anti-Roma racism, sexism, transphobia, homophobia, lesbophobia, biphobia, interphobia, ableism, classism, ageism, fatphobia, serophobia and all the others.
+
 ## How to use it
 
 Copy the text into a LICENSE file in your project and, in the "Copyright" line, put your year and your name or your collective's. The English text is the reference. We recognise neither the State nor its institutions, instruments of capitalism and of oppression serving the capitalist class. We consider this license free: for the freedom of all workers and of the whole proletariat.

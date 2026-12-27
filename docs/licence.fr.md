@@ -10,6 +10,10 @@ Le capital, l'État et les hiérarchies exploitent et dominent. Ce logiciel est 
 
 Nous sommes contre le droit d'auteur et la propriété intellectuelle. C'est une aberration qui ne devrait pas exister : les idées, les savoirs et les programmes appartiennent à toutes et à tous. Mais nous vivons dans une société capitaliste, qui l'impose. Nous le combattons fermement, et nous maintenons cette licence pour retourner cette arme contre celles et ceux qui s'approprient le travail des autres. La mention de copyright ci-dessus ne revendique aucune propriété : elle sert seulement à empêcher cette appropriation. Le jour où le droit d'auteur disparaîtra, cette licence n'aura plus de raison d'être.
 
+## Contre toutes les discriminations
+
+Nous combattons toutes les discriminations et toutes les oppressions : le racisme, la xénophobie, l'antisémitisme, l'islamophobie, la romophobie, le sexisme, la transphobie, l'homophobie, la lesbophobie, la biphobie, l'interphobie, le validisme, le mépris de classe, l'âgisme, la grossophobie, la sérophobie et toutes les autres.
+
 ## 1. Ce qui est permis
 
 Toute personne ou organisation autorisée par l'article 2 peut, gratuitement, utiliser, étudier, copier, modifier et partager le logiciel.
@@ -22,7 +26,7 @@ b. Un collectif, une association ou une coopérative qui réunit toutes les cond
 - il est autogéré : aucune hiérarchie, les décisions sont prises par les personnes concernées, à égalité ;
 - les mandats, s'il y en a, sont précis, limités dans le temps et révocables ;
 - personne ne tire de profit du travail d'une autre ;
-- il défend les libertés et ne soutient ni l'autoritarisme, ni le fascisme, ni le racisme, ni aucune autre forme d'oppression.
+- il défend les libertés et ne soutient ni l'autoritarisme, ni le fascisme, ni aucune des discriminations citées plus haut, ni aucune autre forme d'oppression.
 
 ## 3. Qui est exclu
 
@@ -34,7 +38,7 @@ b. à l'armée, à la police, aux services de renseignement, à l'administration
 
 c. aux entreprises capitalistes et à toute organisation hiérarchisée ;
 
-d. aux partis et organisations autoritaires, fascistes ou racistes ;
+d. aux partis et organisations autoritaires, fascistes, racistes, sexistes, transphobes, homophobes ou discriminatoires à tout autre titre, et à toute personne qui agit pour leur compte ou pour promouvoir une discrimination ;
 
 e. à quiconque agit pour le compte, sous contrat ou au profit d'une des entités ci-dessus, pour cette activité.
 

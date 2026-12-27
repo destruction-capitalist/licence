@@ -10,6 +10,10 @@ El capital, el Estado y las jerarquías explotan y dominan. Este programa está 
 
 Estamos contra el derecho de autor y la propiedad intelectual. Es una aberración que no debería existir: las ideas, los saberes y los programas pertenecen a todas y a todos. Pero vivimos en una sociedad capitalista que lo impone. Lo combatimos con firmeza, y mantenemos esta licencia para volver esa arma contra quienes se apropian del trabajo ajeno. La mención de copyright de arriba no reivindica ninguna propiedad: solo sirve para impedir esa apropiación. El día en que desaparezca el derecho de autor, esta licencia ya no tendrá razón de ser.
 
+## Contra todas las discriminaciones
+
+Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xenofobia, el antisemitismo, la islamofobia, el antigitanismo, el sexismo, la transfobia, la homofobia, la lesbofobia, la bifobia, la interfobia, el capacitismo, el clasismo, el edadismo, la gordofobia, la serofobia y todas las demás.
+
 ## 1. Qué está permitido
 
 Toda persona u organización autorizada por el artículo 2 puede, gratuitamente, usar, estudiar, copiar, modificar y compartir el programa.
@@ -22,7 +26,7 @@ b. Un colectivo, una asociación o una cooperativa que cumpla todas estas condic
 - está autogestionado: sin jerarquía, las decisiones las toman en igualdad las personas afectadas;
 - los mandatos, si existen, son precisos, limitados en el tiempo y revocables;
 - nadie saca provecho del trabajo de otra persona;
-- defiende las libertades y no apoya ni el autoritarismo, ni el fascismo, ni el racismo, ni ninguna otra forma de opresión.
+- defiende las libertades y no apoya ni el autoritarismo, ni el fascismo, ni ninguna de las discriminaciones citadas arriba, ni ninguna otra forma de opresión.
 
 ## 3. Quién está excluido
 
@@ -34,7 +38,7 @@ b. al ejército, a la policía, a los servicios de inteligencia, a la administra
 
 c. a las empresas capitalistas y a toda organización jerárquica;
 
-d. a los partidos y organizaciones autoritarios, fascistas o racistas;
+d. a los partidos y organizaciones autoritarios, fascistas, racistas, sexistas, tránsfobos, homófobos o discriminatorios por cualquier otro motivo, y a toda persona que actúe por su cuenta o para promover una discriminación;
 
 e. a quien actúe por cuenta, bajo contrato o en beneficio de una de las entidades anteriores, para esa actividad.
 
