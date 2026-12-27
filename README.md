@@ -11,7 +11,7 @@ Software for those who free themselves. Closed to capital, the State and hierarc
 
 ## Against all discrimination
 
-We fight every form of discrimination and oppression: racism, xenophobia, antisemitism, Islamophobia, anti-Roma racism, sexism, transphobia, homophobia, lesbophobia, biphobia, interphobia, ableism, classism, ageism, fatphobia, serophobia and all the others.
+We fight every form of discrimination and oppression: racism, xenophobia, sexism, transphobia, homophobia, lesbophobia, biphobia, interphobia, ableism, classism, ageism, fatphobia, serophobia and all the others.
 
 ## The badge
 

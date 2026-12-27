@@ -11,7 +11,7 @@ Programas para quienes se emancipan. Cerrados al capital, al Estado y a las jera
 
 ## Contra todas las discriminaciones
 
-Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xenofobia, el antisemitismo, la islamofobia, el antigitanismo, el sexismo, la transfobia, la homofobia, la lesbofobia, la bifobia, la interfobia, el capacitismo, el clasismo, el edadismo, la gordofobia, la serofobia y todas las demás.
+Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xenofobia, el sexismo, la transfobia, la homofobia, la lesbofobia, la bifobia, la interfobia, el capacitismo, el clasismo, el edadismo, la gordofobia, la serofobia y todas las demás.
 
 ## La insignia
 

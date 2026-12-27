@@ -12,7 +12,7 @@ Estamos contra el derecho de autor y la propiedad intelectual. Es una aberració
 
 ## Contra todas las discriminaciones
 
-Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xenofobia, el antisemitismo, la islamofobia, el antigitanismo, el sexismo, la transfobia, la homofobia, la lesbofobia, la bifobia, la interfobia, el capacitismo, el clasismo, el edadismo, la gordofobia, la serofobia y todas las demás.
+Combatimos todas las discriminaciones y todas las opresiones: el racismo, la xenofobia, el sexismo, la transfobia, la homofobia, la lesbofobia, la bifobia, la interfobia, el capacitismo, el clasismo, el edadismo, la gordofobia, la serofobia y todas las demás.
 
 ## 1. Qué está permitido
 
