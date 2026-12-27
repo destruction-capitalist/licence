@@ -1,6 +1,6 @@
 # Permesilo Detruo de la Kapitalismo 1.0
 
-Copyright © [jaro] [rajtigitoj]
+Copyright © 2026 Destruction Capitaliste
 
 ## Kial
 

@@ -1,6 +1,6 @@
 # Licencia Destrucción Capitalista 1.0
 
-Copyright © [año] [titulares]
+Copyright © 2026 Destruction Capitaliste
 
 ## Por qué
 

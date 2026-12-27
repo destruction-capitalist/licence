@@ -11,4 +11,4 @@ Des logiciels pour celles et ceux qui s'émancipent. Fermés au capital, à l'É
 
 ## Comment l'utiliser
 
-Copiez le texte dans un fichier LICENSE de votre projet et remplissez l'année et les titulaires. Le texte anglais fait référence. Ce n'est pas une licence libre au sens de la FSF ou de l'OSI : nous assumons ouvertement ce désaccord. Elle n'a pas encore été éprouvée devant un tribunal.
+Copiez le texte dans un fichier LICENSE de votre projet et, dans la ligne « Copyright », mettez votre année et votre nom ou celui de votre collectif. Le texte anglais fait référence. Ce n'est pas une licence libre au sens de la FSF ou de l'OSI : nous assumons ouvertement ce désaccord. Elle n'a pas encore été éprouvée devant un tribunal.

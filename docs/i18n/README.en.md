@@ -11,4 +11,4 @@ Software for those who free themselves. Closed to capital, the State and hierarc
 
 ## How to use it
 
-Copy the text into a LICENSE file in your project and fill in the year and holders. The English text is the reference. It is not a free license as the FSF or the OSI define it: we take that disagreement on openly. No court has tested it yet.
+Copy the text into a LICENSE file in your project and, in the "Copyright" line, put your year and your name or your collective's. The English text is the reference. It is not a free license as the FSF or the OSI define it: we take that disagreement on openly. No court has tested it yet.
