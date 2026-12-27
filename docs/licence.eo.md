@@ -56,4 +56,6 @@ La rajtoj estingiĝas tuj kiam iu kondiĉo ne plu estas respektata. Ili revenas,
 
 ## 7. Neniu garantio
 
-La programaro estas liverata tia, kia ĝi estas, sen ajna garantio, en la limoj permesataj de la leĝo. La aŭtoroj ne respondecas pri damaĝoj ligitaj al ĝia uzo.
+La programaro estas liverata tia, kia ĝi estas, sen ajna garantio. La aŭtoroj ne respondecas pri damaĝoj ligitaj al ĝia uzo.
+
+Ni estas kontraŭ la burĝa leĝo kaj ĝia fetiĉismo, katenoj por la libereco. Kiel Jean Grave skribis en « Le Fétichisme de la loi » (La fetiĉismo de la leĝo, 1895): « la leĝo estas nur la rajto de la plej forta, ilo en la manoj de tiuj, kiuj tenas la potencon » kaj « Ne ekzistas leĝo, kiu, pro tio mem, ke ĝi estas la leĝo, ne vundas iun en ĝia individueco ».
