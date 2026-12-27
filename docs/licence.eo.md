@@ -1,14 +1,12 @@
 # Permesilo Detruo de la Kapitalismo 1.0
 
-Copyright © 2026 Destruction Capitaliste
-
 ## Kial
 
 La kapitalo, la ŝtato kaj la hierarkioj ekspluatas kaj regas. Ĉi tiu programaro estas farita por la homoj kaj kolektivoj, kiuj emancipiĝas de ili. Ĝi estas malfermita al ili, kaj fermita al tio, kio ilin subpremas. Tia estas nia koncepto de libereco.
 
 ## Kontraŭ la aŭtorrajto
 
-Ni estas kontraŭ la aŭtorrajto kaj la intelekta proprieto. Ĝi estas absurdaĵo, kiu ne devus ekzisti: la ideoj, la scioj kaj la programoj apartenas al ĉiuj. Sed ni vivas en kapitalisma socio, kiu ĝin trudas. Ni firme batalas kontraŭ ĝi, kaj ni tenas ĉi tiun permesilon por turni tiun armilon kontraŭ tiujn, kiuj alproprigas al si la laboron de aliaj. La kopirajta mencio supre postulas neniun proprieton: ĝi nur servas por malhelpi tiun alproprigon. La tagon, kiam la aŭtorrajto malaperos, ĉi tiu permesilo ne plu havos kialon.
+Ni estas kontraŭ la aŭtorrajto kaj la intelekta proprieto. Ĝi estas absurdaĵo, kiu ne devus ekzisti: la ideoj, la scioj kaj la programoj apartenas al ĉiuj. Sed ni vivas en kapitalisma socio, kiu ĝin trudas. Ni firme batalas kontraŭ ĝi, kaj ni tenas ĉi tiun permesilon por turni tiun armilon kontraŭ tiujn, kiuj alproprigas al si la laboron de aliaj. Ni estas kontraŭ la privata proprieto de la produktiloj, materiaj kaj intelektaj. Neniu kopirajta mencio estas postulata, kaj ni forte malkonsilas ĝin. La tagon, kiam la aŭtorrajto malaperos, ĉi tiu permesilo ne plu havos kialon.
 
 ## Kontraŭ ĉiuj diskriminacioj
 
@@ -48,7 +46,7 @@ e. al ĉiu, kiu agas nome, kontrakte aŭ profite de unu el la supraj, por tiu ag
 
 ## 5. Devoj
 
-Ĉi tiu permesilo kaj la kopirajta mencio akompanas ĉiun kopion aŭ modifitan version.
+Ĉi tiu permesilo akompanas ĉiun kopion aŭ modifitan version. Neniu kopirajta mencio estas deviga, kaj ni forte malkonsilas ĝin.
 
 ## 6. La kodo restas malfermita
 

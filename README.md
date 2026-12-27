@@ -46,4 +46,4 @@ Markdown (small):
 
 ## How to use it
 
-Copy the text into a LICENSE file in your project and, in the "Copyright" line, put your year and your name or your collective's. The English text is the reference. We recognise neither the State nor its institutions, instruments of capitalism and of oppression serving the capitalist class. We consider this license free: for the freedom of all workers and of the whole proletariat.
+Copy the text into a LICENSE file in your project. You do not need to add your name. The English text is the reference. We recognise neither the State nor its institutions, instruments of capitalism and of oppression serving the capitalist class. We consider this license free: for the freedom of all workers and of the whole proletariat.
