@@ -1,0 +1,55 @@
+# Permesilo Detruo de la Kapitalismo 1.0
+
+Copyright © [jaro] [rajtigitoj]
+
+## Kial
+
+La kapitalo, la ŝtato kaj la hierarkioj ekspluatas kaj regas. Ĉi tiu programaro estas farita por la homoj kaj kolektivoj, kiuj emancipiĝas de ili. Ĝi estas malfermita al ili, kaj fermita al tio, kio ilin subpremas. Tia estas nia koncepto de libereco.
+
+## Kontraŭ la aŭtorrajto
+
+Ni estas kontraŭ la aŭtorrajto kaj la intelekta proprieto. Ĝi estas absurdaĵo, kiu ne devus ekzisti: la ideoj, la scioj kaj la programoj apartenas al ĉiuj. Sed ni vivas en kapitalisma socio, kiu ĝin trudas. Ni firme batalas kontraŭ ĝi, kaj ni tenas ĉi tiun permesilon por turni tiun armilon kontraŭ tiujn, kiuj alproprigas al si la laboron de aliaj. La kopirajta mencio supre postulas neniun proprieton: ĝi nur servas por malhelpi tiun alproprigon. La tagon, kiam la aŭtorrajto malaperos, ĉi tiu permesilo ne plu havos kialon.
+
+## 1. Kio estas permesata
+
+Ĉiu persono aŭ organizaĵo rajtigita de la artikolo 2 povas senpage uzi, studi, kopii, modifi kaj dividi la programaron.
+
+## 2. Kiu estas rajtigita
+
+a. Persono, aganta en sia propra nomo aŭ por sia propra laboro.
+
+b. Kolektivo, asocio aŭ kooperativo, kiu plenumas ĉiujn jenajn kondiĉojn:
+- ĝi estas memmastrumata: neniu hierarkio, la decidojn egalrajte faras la koncernatoj;
+- la mandatoj, se ili ekzistas, estas precizaj, tempe limigitaj kaj revokeblaj;
+- neniu profitas de la laboro de alia;
+- ĝi defendas la liberecojn kaj subtenas nek aŭtoritatismon, nek faŝismon, nek rasismon, nek ajnan alian formon de subpremo.
+
+## 3. Kiu estas ekskludita
+
+Neniu rajto estas donata:
+
+a. al la ŝtato, la lokaj aŭtoritatoj, la administracioj kaj la publikaj aŭ ŝtataj institucioj;
+
+b. al la armeo, la polico, la sekretaj servoj, la prizona administracio kaj la sekurecaj servoj;
+
+c. al la kapitalismaj entreprenoj kaj al ĉiu hierarkia organizaĵo;
+
+d. al la aŭtoritatismaj, faŝismaj aŭ rasismaj partioj kaj organizaĵoj;
+
+e. al ĉiu, kiu agas nome, kontrakte aŭ profite de unu el la supraj, por tiu agado.
+
+## 4. Samkondiĉa dividado
+
+Ĉiu modifita versio, disdonata aŭ proponata kiel reta servo, estas publikigata kun sia kompleta fontkodo, sub ĉi tiu sama permesilo.
+
+## 5. Devoj
+
+Ĉi tiu permesilo kaj la kopirajta mencio akompanas ĉiun kopion aŭ modifitan version.
+
+## 6. Fino de la rajtoj
+
+La rajtoj estingiĝas tuj kiam iu kondiĉo ne plu estas respektata. Ili revenas, se la situacio estas korektita ene de tridek tagoj post ĝia signalo.
+
+## 7. Neniu garantio
+
+La programaro estas liverata tia, kia ĝi estas, sen ajna garantio, en la limoj permesataj de la leĝo. La aŭtoroj ne respondecas pri damaĝoj ligitaj al ĝia uzo.
