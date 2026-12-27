@@ -7,7 +7,7 @@ Software for those who free themselves. Closed to capital, the State and hierarc
 [English](README.md) · [Français](docs/i18n/README.fr.md) · [Español](docs/i18n/README.es.md) · [Esperanto](docs/i18n/README.eo.md)
 
 - [Read the license](LICENSE)
-- [Web](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/)
+- [Web](https://destruction-capitalist.github.io/licence/)
 
 ## Against all discrimination
 

@@ -7,7 +7,7 @@ Des logiciels pour celles et ceux qui s'émancipent. Fermés au capital, à l'É
 [English](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [Español](../../docs/i18n/README.es.md) · [Esperanto](../../docs/i18n/README.eo.md)
 
 - [Lire la licence](../../docs/licence.fr.md)
-- [Web](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/)
+- [Web](https://destruction-capitalist.github.io/licence/)
 
 ## Contre toutes les discriminations
 

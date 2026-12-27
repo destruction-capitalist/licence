@@ -7,7 +7,7 @@ Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la
 [English](../../README.md) · [Français](../../docs/i18n/README.fr.md) · [Español](../../docs/i18n/README.es.md) · [Esperanto](../../docs/i18n/README.eo.md)
 
 - [Legi la permesilon](../../docs/licence.eo.md)
-- [Web](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/)
+- [Web](https://destruction-capitalist.github.io/licence/)
 
 ## Kontraŭ ĉiuj diskriminacioj
 
