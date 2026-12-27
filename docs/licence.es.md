@@ -54,8 +54,6 @@ Esta licencia y la mención de copyright acompañan toda copia o versión modifi
 
 Los derechos se extinguen en cuanto deja de cumplirse una condición. Vuelven si la situación se corrige en los treinta días siguientes a su señalamiento.
 
-## 7. Sin garantía
-
-El programa se entrega tal cual, sin garantía de ningún tipo. Las autoras y autores no responden de los daños ligados a su uso.
+## 7. ¡Viva la libertad!
 
 Estamos contra la ley burguesa y su fetichismo, una traba a la libertad. Como escribió Jean Grave en «Le Fétichisme de la loi» (El fetichismo de la ley, 1895): «la ley no es más que la razón del más fuerte, un instrumento en manos de quienes detentan el poder» y «No hay ley que, por el hecho de ser la ley, no hiera a alguien en su individualidad».

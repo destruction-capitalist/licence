@@ -54,8 +54,6 @@ La présente licence et la mention de copyright accompagnent toute copie ou vers
 
 Les droits s'éteignent dès qu'une condition n'est plus respectée. Ils reviennent si la situation est corrigée dans les trente jours suivant son signalement.
 
-## 7. Absence de garantie
-
-Le logiciel est fourni tel quel, sans garantie d'aucune sorte. Les autrices et auteurs ne répondent pas des dommages liés à son utilisation.
+## 7. Vive la liberté !
 
 Nous sommes contre la loi bourgeoise et son fétichisme, entrave à la liberté. Comme l'écrit Jean Grave dans « Le Fétichisme de la loi » (1895) : « la loi n’est que la raison du plus fort, un instrument, aux mains de ceux qui détiennent le pouvoir » et « Il n’y a pas de loi qui, par le fait qu’elle est la loi, ne blesse quelqu’un dans son individualité ».
