@@ -11,4 +11,4 @@ Programas para quienes se emancipan. Cerrados al capital, al Estado y a las jera
 
 ## Cómo usarla
 
-Copie el texto en un archivo LICENSE de su proyecto y, en la línea «Copyright», ponga su año y su nombre o el de su colectivo. El texto inglés es la referencia. No es una licencia libre según la FSF o la OSI: asumimos abiertamente ese desacuerdo. Ningún tribunal la ha examinado todavía.
+Copie el texto en un archivo LICENSE de su proyecto y, en la línea «Copyright», ponga su año y su nombre o el de su colectivo. El texto inglés es la referencia. No reconocemos ni al Estado ni a las instituciones, instrumentos del capitalismo y de la opresión al servicio de la clase capitalista. Consideramos que esta licencia es libre: por la libertad de todas las trabajadoras, de todos los trabajadores y de todo el proletariado.
