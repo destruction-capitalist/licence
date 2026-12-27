@@ -50,9 +50,9 @@ e. al ĉiu, kiu agas nome, kontrakte aŭ profite de unu el la supraj, por tiu ag
 
 Ĉi tiu permesilo kaj la kopirajta mencio akompanas ĉiun kopion aŭ modifitan version.
 
-## 6. Fino de la rajtoj
+## 6. La kodo restas malfermita
 
-La rajtoj estingiĝas tuj kiam iu kondiĉo ne plu estas respektata. Ili revenas, se la situacio estas korektita ene de tridek tagoj post ĝia signalo.
+Ni neniam postulas la forigon de kodo. Gravas nur, ke ĝi restu malfermita. Persono aŭ kolektivo, kiu ne publikigas sian kodon, estas invitata publikigi ĝin.
 
 ## 7. Vivu la libereco!
 

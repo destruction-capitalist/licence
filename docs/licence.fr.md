@@ -50,9 +50,9 @@ Toute version modifiée, distribuée ou proposée en service en ligne, est publi
 
 La présente licence et la mention de copyright accompagnent toute copie ou version modifiée.
 
-## 6. Fin des droits
+## 6. Le code reste ouvert
 
-Les droits s'éteignent dès qu'une condition n'est plus respectée. Ils reviennent si la situation est corrigée dans les trente jours suivant son signalement.
+Nous ne demandons jamais la suppression d’un code. La seule chose qui compte est qu’il reste ouvert. Une personne ou un collectif qui ne publie pas son code est invité à le publier.
 
 ## 7. Vive la liberté !
 

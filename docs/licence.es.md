@@ -50,9 +50,9 @@ Toda versión modificada que se distribuya o se ofrezca como servicio en línea 
 
 Esta licencia y la mención de copyright acompañan toda copia o versión modificada.
 
-## 6. Fin de los derechos
+## 6. El código sigue abierto
 
-Los derechos se extinguen en cuanto deja de cumplirse una condición. Vuelven si la situación se corrige en los treinta días siguientes a su señalamiento.
+Nunca pedimos que se borre un código. Lo único que importa es que siga abierto. Se invita a la persona o al colectivo que no publique su código a publicarlo.
 
 ## 7. ¡Viva la libertad!
 
