@@ -46,4 +46,4 @@ Markdown (small):
 
 ## Comment l'utiliser
 
-Copiez le texte dans un fichier LICENSE de votre projet et, dans la ligne « Copyright », mettez votre année et votre nom ou celui de votre collectif. Le texte anglais fait référence. Nous ne reconnaissons ni l'État ni les institutions, instruments du capitalisme et de l'oppression au service de la classe capitaliste. Nous considérons que cette licence est libre : pour la liberté de toutes les travailleuses, de tous les travailleurs et de tout le prolétariat.
+Copiez le texte dans un fichier LICENSE de votre projet. Il n’est pas nécessaire d’y mettre votre nom. Le texte anglais fait référence. Nous ne reconnaissons ni l'État ni les institutions, instruments du capitalisme et de l'oppression au service de la classe capitaliste. Nous considérons que cette licence est libre : pour la liberté de toutes les travailleuses, de tous les travailleurs et de tout le prolétariat.

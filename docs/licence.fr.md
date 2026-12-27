@@ -1,14 +1,12 @@
 # Licence Destruction Capitaliste 1.0
 
-Copyright © 2026 Destruction Capitaliste
-
 ## Pourquoi
 
 Le capital, l'État et les hiérarchies exploitent et dominent. Ce logiciel est fait pour les personnes et les collectifs qui s'en émancipent. Il leur est ouvert, et fermé à ce qui les opprime. C'est notre conception du libre.
 
 ## Contre le droit d'auteur
 
-Nous sommes contre le droit d'auteur et la propriété intellectuelle. C'est une aberration qui ne devrait pas exister : les idées, les savoirs et les programmes appartiennent à toutes et à tous. Mais nous vivons dans une société capitaliste, qui l'impose. Nous le combattons fermement, et nous maintenons cette licence pour retourner cette arme contre celles et ceux qui s'approprient le travail des autres. La mention de copyright ci-dessus ne revendique aucune propriété : elle sert seulement à empêcher cette appropriation. Le jour où le droit d'auteur disparaîtra, cette licence n'aura plus de raison d'être.
+Nous sommes contre le droit d'auteur et la propriété intellectuelle. C'est une aberration qui ne devrait pas exister : les idées, les savoirs et les programmes appartiennent à toutes et à tous. Mais nous vivons dans une société capitaliste, qui l'impose. Nous le combattons fermement, et nous maintenons cette licence pour retourner cette arme contre celles et ceux qui s'approprient le travail des autres. Nous sommes contre la propriété privée des moyens de production, matériels et intellectuels. Nous ne voulons aucune mention de copyright, parce que nous sommes contre. Le jour où le droit d'auteur disparaîtra, cette licence n'aura plus de raison d'être.
 
 ## Contre toutes les discriminations
 
@@ -48,7 +46,7 @@ Toute version modifiée, distribuée ou proposée en service en ligne, est publi
 
 ## 5. Obligations
 
-La présente licence et la mention de copyright accompagnent toute copie ou version modifiée.
+La présente licence accompagne toute copie ou version modifiée. Nous ne voulons aucune mention de copyright, parce que nous sommes contre.
 
 ## 6. Le code reste ouvert
 

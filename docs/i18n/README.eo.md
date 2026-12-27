@@ -46,4 +46,4 @@ Markdown (small):
 
 ## Kiel uzi ĝin
 
-Kopiu la tekston en dosieron LICENSE de via projekto kaj en la linio « Copyright » metu vian jaron kaj vian nomon aŭ tiun de via kolektivo. La angla teksto estas la referenco. Ni rekonas nek la ŝtaton, nek la instituciojn, ilojn de la kapitalismo kaj de la subpremo servantajn la kapitalistan klason. Ni konsideras ĉi tiun permesilon libera: por la libereco de ĉiuj laboristoj kaj de la tuta proletaro.
+Kopiu la tekston en dosieron LICENSE de via projekto. Ne necesas aldoni vian nomon. La angla teksto estas la referenco. Ni rekonas nek la ŝtaton, nek la instituciojn, ilojn de la kapitalismo kaj de la subpremo servantajn la kapitalistan klason. Ni konsideras ĉi tiun permesilon libera: por la libereco de ĉiuj laboristoj kaj de la tuta proletaro.
